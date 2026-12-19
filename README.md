@@ -12,6 +12,8 @@ Aplicație nativă pentru macOS, construită în SwiftUI. Regulile se combină �
 
 Toate versiunile și manualele: [Releases](https://github.com/seotoolpro/renamerpro/releases)
 
+📖 Prezentare completă, ghid și noutăți: **[RenamerPro pe seotoolpro.ro](https://www.seotoolpro.ro/p/renamerpro.html)**
+
 ## 🎬 Video RenamerPro
 
 [![RenamerPro: tutorial video pe YouTube](https://img.youtube.com/vi/1peEeop5-F8/maxresdefault.jpg)](https://youtu.be/1peEeop5-F8)
@@ -58,4 +60,4 @@ macOS 14 Sonoma sau mai nou, pe Mac cu Apple Silicon sau Intel.
 
 ---
 
-Autor: Marius Surdu · [seotoolpro.ro](https://seotoolpro.ro) · [TikTok @seotoolpro.ro](https://www.tiktok.com/@seotoolpro.ro)
+Autor: Marius Surdu · [seotoolpro.ro](https://www.seotoolpro.ro/) · [TikTok @seotoolpro.ro](https://www.tiktok.com/@seotoolpro.ro)
